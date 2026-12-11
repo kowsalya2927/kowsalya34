@@ -1,0 +1,50 @@
+body {
+  background-color:lightblue;
+  font-family: Arial, sens-serif;
+}
+.app {
+  text-align: center;
+  padding: 30px;
+}
+h1 {
+  color: black;
+  margin: 30px;
+}
+.student-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+}
+.student-card {
+  background-color: lavenderblush;
+  width: 300px;
+  padding: 20px;
+  margin: auto;
+  border-radius: 9px;
+  border-style: solid;
+}
+.student-card h2 {
+  color: black;
+  text-align: left;
+}
+.student-card p {
+  color: black;
+  text-align: left;
+}
+button {
+  background-color: blue;
+  color: white;
+  padding:  8px 18px;
+  border: auto;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: darkblue;
+}
+@media (max-width: 600px) {
+  .student-card {
+    width: 85%;
+  }
+}
